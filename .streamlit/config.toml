@@ -1,7 +1,33 @@
 
 [theme]
 base = "light"
-primaryColor = "#205c4b"
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F0FDF4"
-textColor = "#1F2937"
+
+# Brand colours
+primaryColor = "#15803D"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+
+# Typography
+font = "sans serif"
+headingFont = "sans serif"
+codeFont = "monospace"
+
+# Interface styling
+baseRadius = "large"
+buttonRadius = "medium"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F0FDF4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+primaryColor = "#15803D"
+
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
