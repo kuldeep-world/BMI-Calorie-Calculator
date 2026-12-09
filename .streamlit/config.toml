@@ -9,20 +9,14 @@ secondaryBackgroundColor = "#FFFFFF"
 textColor = "#1E293B"
 
 # Typography
-font = "sans serif"
-headingFont = "helvetica"
+font = "poppins"
+headingFont = "league spartan"
 codeFont = "monospace"
 
 # Interface styling
 baseRadius = "large"
 buttonRadius = "medium"
 showWidgetBorder = true
-
-[theme.sidebar]
-backgroundColor = "#F0FDF4"
-secondaryBackgroundColor = "#FFFFFF"
-textColor = "#1E293B"
-primaryColor = "#15803D"
 
 [server]
 headless = true
