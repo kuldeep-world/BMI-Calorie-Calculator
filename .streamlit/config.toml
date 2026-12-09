@@ -10,7 +10,7 @@ textColor = "#1E293B"
 
 # Typography
 font = "poppins"
-headingFont = "league spartan"
+headingFont = "unbounded"
 codeFont = "monospace"
 
 # Interface styling
