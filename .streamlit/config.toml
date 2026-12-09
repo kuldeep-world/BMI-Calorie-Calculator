@@ -9,8 +9,8 @@ secondaryBackgroundColor = "#FFFFFF"
 textColor = "#1E293B"
 
 # Typography
-font = "poppins"
-headingFont = "unbounded"
+font = "gill sans"
+headingFont = "poppins"
 codeFont = "monospace"
 
 # Interface styling
