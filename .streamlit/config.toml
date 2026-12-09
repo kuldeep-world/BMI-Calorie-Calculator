@@ -10,7 +10,7 @@ textColor = "#1E293B"
 
 # Typography
 font = "gill sans"
-headingFont = "poppins"
+headingFont = "helvetica"
 codeFont = "monospace"
 
 # Interface styling
