@@ -18,6 +18,12 @@ baseRadius = "large"
 buttonRadius = "medium"
 showWidgetBorder = true
 
+[theme.sidebar]
+backgroundColor = "#F0FDF4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+primaryColor = "#15803D"
+
 [server]
 headless = true
 enableCORS = false
